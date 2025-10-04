@@ -13,7 +13,7 @@
 
 - 🤝 I’m looking for help with **my connections**
 
-- 📫 How to reach me **fa070436@gmail.com**
+- 📫 How to reach me **imfarhan.kol@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
