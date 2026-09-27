@@ -167,8 +167,15 @@ Currently working across:
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FarhaN400&show_icons=true&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarhaN400&layout=compact&hide_border=true" height="165" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=FarhaN400&show_icons=true&hide_border=true"
+    height="165"
+  />
+
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=FarhaN400&layout=compact&hide_border=true"
+    height="165"
+  />
 </p>
 
 ---
