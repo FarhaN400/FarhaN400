@@ -1,32 +1,123 @@
-<h1 align="center">Farhan Akhtar</h1>
-<p align="center"><strong>Applied AI &amp; Backend Engineering</strong> · Final-year B.Tech CSE student at MAKAUT</p>
+<h1 align="center">Hi 👋, I'm Farhan Akhtar</h1>
+
+<h3 align="center">
+AI/ML & Generative AI Developer | B.Tech CSE | RAG • LLMs • NLP • Java DSA
+</h3>
+
 <p align="center">
-  <a href="https://uniai.imfarhan-kol.workers.dev/"><strong>Try UniAI ↗</strong></a> ·
-  <a href="https://farhan-portfolio-wheat.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/farhan-akhtar-7050b92b5/">LinkedIn</a> ·
-  <a href="mailto:imfarhan.kol@gmail.com">Email</a>
+I build AI tools for students, explore computer vision, and solve algorithm problems in Java.
 </p>
 
-I build tools that help people find and verify information buried in documents. I’m looking for **AI/ML and backend engineering roles** where I can work on retrieval, model evaluation, and APIs.
+<p align="center">
+  <a href="https://www.linkedin.com/in/farhan-akhtar-7050b92b5/">
+    <img src="https://img.shields.io/badge/LinkedIn-Farhan%20Akhtar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/imfarhan_/">
+    <img src="https://img.shields.io/badge/LeetCode-imfarhan_-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://farhan-portfolio-wheat.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 
-## [UniAI](https://github.com/FarhaN400/UniAi) · Ask a question, check the original notice
+---
 
-> *“Has the exam form deadline been extended? Show me the latest circular.”*
+## 👨‍💻 About Me
 
-At my university, a deadline can change across several PDFs. Some are scans. I built UniAI so students can ask a question in plain English and open the official notice behind the answer.
+- 🎓 Final-year **B.Tech Computer Science & Engineering** student at **MAKAUT**
+- 🔬 Building a [GPT decoder in PyTorch](https://github.com/FarhaN400/UniAi/tree/main/llm) as a separate experiment alongside UniAI
+- 💼 Open to **AI/ML, Generative AI, Backend and Software Engineering** opportunities
 
-[![UniAI chat interface](https://raw.githubusercontent.com/FarhaN400/UniAi/main/assets/frontend-preview.png)](https://uniai.imfarhan-kol.workers.dev/)
+---
 
-| Engineering challenge | How I approached it |
-| --- | --- |
-| Scanned circulars | Combined [PDF text extraction and Tesseract OCR](https://github.com/FarhaN400/UniAi/blob/main/backend/Module2/ocr.py) to handle both digital and scanned notices. |
-| Finding evidence | Built a [retrieval pipeline](https://github.com/FarhaN400/UniAi/blob/main/docs/architecture.md) with MongoDB and Pinecone, connected to a React client through FastAPI. |
-| Checking answers | Created a [50-question evaluation](https://github.com/FarhaN400/UniAi/tree/main/backend/evaluation) covering nine categories, including follow-ups and questions where evidence is missing. |
+## 📌 Featured Projects
 
-## More of my work
+| Project | What you’ll find | Core tools |
+| --- | --- | --- |
+| 🎓 **[UniAI](https://github.com/FarhaN400/UniAi)** | Ask about a university deadline and open the official PDF behind the answer. OCR handles scanned notices. [Try the app ↗](https://uniai.imfarhan-kol.workers.dev/) | FastAPI, React, MongoDB, Pinecone |
+| 👁️ **[ExamLens AI](https://github.com/FarhaN400/ExamLens-AI)** | An early-stage computer vision project aiming to flag moments in exam footage for human review. [Explore the roadmap](https://github.com/FarhaN400/ExamLens-AI#-development-roadmap) | Python, OpenCV |
+| 🧩 **[LeetCode Solutions](https://github.com/FarhaN400/Leet_Code_Solutions)** | Browse Java solutions by pattern, from two pointers to graph traversal and dynamic programming. | Java, DSA |
+| 💬 **[WhatsApp Chat Analyzer](https://github.com/FarhaN400/WhatsApp_Chat_Analyzer)** | Explore when a chat is busiest with participant filters, activity heatmaps and emoji charts. | Pandas, Seaborn, Streamlit |
+| 📨 **[Spam Message Detector](https://github.com/FarhaN400/Spam_mssg_detector)** | Classify SMS and email text using tokenization, stemming and TF-IDF features. | NLTK, scikit-learn, Streamlit |
 
-- **[Complaint intake assistant](https://github.com/FarhaN400/Intern)** · For a product engineering assignment, I built a [LangGraph workflow](https://github.com/FarhaN400/Intern/blob/main/backend/app/agents/graph.py) that turns incoming documents into a draft for a quality reviewer. It flags missing fields and possible duplicates before review.
-- **[GPT from scratch](https://github.com/FarhaN400/UniAi/tree/main/llm)** · I’m studying how language models work by implementing a decoder in PyTorch, from [attention](https://github.com/FarhaN400/UniAi/blob/main/llm/model/attention.py) to [next-token predictions](https://github.com/FarhaN400/UniAi/blob/main/llm/model/gpt_model.py). This experiment runs separately from UniAI’s chat backend.
-- **[WhatsApp Chat Analyzer](https://github.com/FarhaN400/WhatsApp_Chat_Analyzer)** · Built a Streamlit dashboard that turns exported chats into daily timelines, activity heatmaps, and word and emoji frequency charts.
+---
 
-**Algorithms in Java** · [My solutions](https://github.com/FarhaN400/Leet_Code_Solutions) · [LeetCode profile](https://leetcode.com/u/imfarhan_/)
+## 🛠️ Tech Stack
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,dart,javascript" />
+</p>
+
+### AI / Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+</p>
+
+`Pandas` • `NumPy` • `Matplotlib` • `NLP` • `Deep Learning` • `Transformers` • `BERT`
+
+### Generative AI
+
+`LangChain` • `RAG` • `LLMs` • `Embeddings` • `Vector Databases` • `Hugging Face` • `Prompt Engineering`
+
+### Backend & Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,mongodb" />
+</p>
+
+`FastAPI` • `MongoDB` • `PyMongo` • `REST APIs`
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,flutter" />
+</p>
+
+---
+
+## 📚 Currently Learning
+
+- Evaluating retrieval quality with [50 university questions](https://github.com/FarhaN400/UniAi/tree/main/backend/evaluation)
+- Implementing causal self-attention and transformer blocks in PyTorch
+- Working with video frames in OpenCV
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=FarhaN400&show_icons=true&hide_border=true"
+    height="165"
+  />
+
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=FarhaN400&layout=compact&hide_border=true"
+    height="165"
+  />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/farhan-akhtar-7050b92b5/">
+    <img src="https://img.shields.io/badge/LinkedIn-Farhan%20Akhtar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/imfarhan_/">
+    <img src="https://img.shields.io/badge/LeetCode-imfarhan_-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="mailto:imfarhan.kol@gmail.com">
+    <img src="https://img.shields.io/badge/Email-imfarhan.kol%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Building practical AI systems, learning deeply, and improving one project at a time.</b>
+</p>
